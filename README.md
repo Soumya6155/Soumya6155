@@ -19,22 +19,16 @@
 
 ### My Featured Projects
 
-* **[CodeAlpha_Task1_WebScraping](https://github.com/Soumya6155/CodeAlpha_Task1_WebScraping)**: Web scraping tool designed to extract structured data efficiently.
-
-  
-* **[CodeAlpha_Task3_DataVisualization](https://github.com/Soumya6155/CodeAlpha_Task3_DataVisualization)**: Data visualization project analyzing key metrics and trends.
-
-  
-* **[Page-replacement-simulator-](https://github.com/Soumya6155/Page-replacement-simulator-)**: Educational web simulator for operating system page replacement algorithms (FIFO, LRU, Optimal).
-
-  
-* **[tic-tac-toe](https://github.com/Soumya6155/tic-tac-toe)**: Interactive web-based Tic-Tac-Toe game.
+**CodeAlpha_Task1_WebScraping**: Web scraping tool designed to extract structured data efficiently.
+**CodeAlpha_Task3_DataVisualization**: Data visualization project analyzing key metrics and trends.
+**Page-replacement-simulator-**: Educational web simulator for operating system page replacement algorithms (FIFO, LRU, Optimal).
+**tic-tac-toe**: Interactive web-based Tic-Tac-Toe game.
 
 ### My most recent articles
 
-* *Getting Started with Web Scraping using Python: A Step-by-Step Guide*
-* *Visualizing Memory Management Algorithms in Operating Systems*
-* *Building Interactive Web Applications with Python and JavaScript*
+Getting Started with Web Scraping using Python: A Step-by-Step Guide
+Visualizing Memory Management Algorithms in Operating Systems
+Building Interactive Web Applications with Python and JavaScript
 
 <div align="center">
   <marquee behavior="scroll" direction="right" scrollamount="8">
@@ -57,22 +51,3 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Soumya6155&theme=dark&layout=compact" alt="Top Languages" />
 </p>
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="100" viewBox="0 0 800 100">
-  <style>
-    circle { fill: #8ecdf7; animation: fall 5s linear infinite; }
-    @keyframes fall { from { transform: translateY(-10px); } to { transform: translateY(110px); } }
-  </style>
-  <circle cx="30" r="3"/>
-  <circle cx="90" r="2" style="animation-duration:7s;animation-delay:-3s"/>
-  <circle cx="150" r="4" style="animation-duration:4s;animation-delay:-1s"/>
-  <circle cx="210" r="2" style="animation-duration:6s;animation-delay:-5s"/>
-  <circle cx="270" r="3" style="animation-duration:8s;animation-delay:-2s"/>
-  <circle cx="330" r="2" style="animation-delay:-4s"/>
-  <circle cx="390" r="4" style="animation-duration:6s;animation-delay:-3s"/>
-  <circle cx="450" r="2" style="animation-duration:4s;animation-delay:-2s"/>
-  <circle cx="510" r="3" style="animation-duration:7s;animation-delay:-6s"/>
-  <circle cx="570" r="2" style="animation-delay:-1s"/>
-  <circle cx="630" r="3" style="animation-duration:8s;animation-delay:-5s"/>
-  <circle cx="690" r="2" style="animation-duration:6s;animation-delay:-4s"/>
-  <circle cx="750" r="4" style="animation-duration:5s;animation-delay:-2s"/>
-</svg>
